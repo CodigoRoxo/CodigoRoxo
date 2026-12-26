@@ -4,7 +4,7 @@
 
 Eu sou o **Matheus Franco**, **Engenheiro de Computação** e programador há mais de 10 anos. Gosto de entender o que acontece *por baixo dos panos*: engenharia reversa, baixo nível, bots e automação.
 
-No **[Código Roxo](https://www.codigoroxo.com.br)** transformo isso em conteúdo prático para **15 mil purplecoders** (+670 mil views). 💜
+No **[Código Roxo](https://www.codigoroxo.com.br)** transformo isso em conteúdo prático para **15 mil purplecoders** (+1 MILHÃO de views). 💜
 
 > ⚠️ Este é o meu novo perfil oficial. O anterior foi perdido após um problema com o 2FA. 😅
 
